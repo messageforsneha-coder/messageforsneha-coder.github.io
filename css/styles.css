@@ -1,0 +1,353 @@
+/* styles.css - Modern ExploreLocal with Parallax + Glassmorphism */
+
+/* Root Variables */
+:root {
+  --accent: #0a74da;
+  --muted: #6b7280;
+  --bg: #f0f4fa;
+  --card-bg: rgba(255, 255, 255, 0.25); /* glass effect */
+  --radius: 16px;
+  --blur: 12px;
+}
+
+/* Global Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: #111827;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Container */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Header */
+/* Header with better visibility */
+.header {
+  position: fixed; /* stays at top */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+
+  background: rgba(0, 0, 0, 0.3); /* darker transparent */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+
+  color: #fff;
+  padding: 15px 0;
+  text-align: center;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+/* Adjust text */
+.header h1 {
+  font-size: 1.8rem;
+  color: #fff;
+}
+
+.header .small {
+  font-size: 0.85rem;
+  opacity: 0.85;
+  color: #ddd;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.nav a:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Hero with Parallax */
+.hero {
+  position: relative;
+  height: 80vh;
+  background: url('../assets/images/hero-placeholder.jpg') center/cover fixed no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 40px;
+}
+.hero h2 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+}
+.hero p {
+  max-width: 700px;
+  margin-bottom: 18px;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.5);
+}
+.hero .btn {
+  font-size: 1.1rem;
+}
+
+/* Glassmorphism Cards */
+.card {
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+  backdrop-filter: blur(var(--blur));
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.15);
+}
+
+/* Grid Layout */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 20px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #0a74da, #0077b6);
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.4s, transform 0.2s;
+}
+.btn:hover {
+  background: linear-gradient(135deg, #0077b6, #0a74da);
+  transform: scale(1.05);
+}
+
+/* Testimonials */
+blockquote {
+  font-style: italic;
+  color: #333;
+  border-left: 4px solid var(--accent);
+  padding-left: 12px;
+  margin: 0;
+}
+blockquote footer {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+/* Footer */
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  color: var(--muted);
+  padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+  .hero {
+    height: 60vh;
+    padding: 20px;
+  }
+}
+.btn-small {
+  background:#888; 
+  color:white; 
+  padding:4px 8px; 
+  border:none; 
+  border-radius:6px; 
+  cursor:pointer; 
+  font-size:0.8rem; 
+  margin-right:6px;
+}
+.btn-small:hover { background:#555; }
+
+  
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #f4f4f9;
+      color: #333;
+    }
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+    header {
+      background: rgba(255,255,255,0.8);
+      backdrop-filter: blur(10px);
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      display: inline-block;
+      margin: 0;
+      font-size: 28px;
+      color: #333;
+    }
+    .nav {
+      float: right;
+    }
+    .nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    .nav a:hover {
+      color: #1e90ff;
+    }
+    .hero {
+      height: 60vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+      background: url('../assets/images/explore-hero.jpg') center/cover fixed no-repeat;
+      position: relative;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.3);
+    }
+    .hero h2, .hero p {
+      position: relative;
+      z-index: 1;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: rgba(255,255,255,0.7);
+      backdrop-filter: blur(8px);
+      border-radius: 15px;
+      padding: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 10px;
+    }
+    .card h3 {
+      margin: 0 0 10px 0;
+    }
+    .card p, figcaption {
+      font-size: 0.95rem;
+      color: #444;
+    }
+    .btn {
+      display: inline-block;
+      background: #1e90ff;
+      color: white;
+      padding: 12px 25px;
+      margin-top: 15px;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #0b5ed7;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #1e90ff;
+    }
+    figure.collage {
+      margin: 0;
+    }
+    figure.collage img {
+      margin-bottom: 10px;
+    }
+    figure.collage figcaption {
+      text-align: center;
+      font-size: 0.9rem;
+      color: #333;
+    }
+    /* Collages Container */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px; /* space between cards */
+  justify-content: center;
+}
+
+/* Individual Collage Card */
+figure.card {
+  background: #fff;
+  padding: 8px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for collage */
+figure.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Collage Image */
+figure.card img {
+  border-radius: 8px;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Caption */
+figure.card figcaption {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #333;
+  font-weight: 500;
+}
+
+  
